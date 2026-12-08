@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Book a Ride | Fun Fair Uganda Limited</title><meta name="description" content="Price your trip by route or distance, see the fare breakdown and send your booking to Fun Fair Uganda on WhatsApp.">
+<link rel="canonical" href="https://funfairugandalimited.co.ug/booking.html">
+<meta name="theme-color" content="#06110d">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png"><link rel="apple-touch-icon" href="/images/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Fun Fair Uganda Limited"><meta property="og:title" content="Book a Ride | Fun Fair Uganda Limited"><meta property="og:description" content="Price your trip by route or distance, see the fare breakdown and send your booking to Fun Fair Uganda on WhatsApp."><meta property="og:url" content="https://funfairugandalimited.co.ug/booking.html"><meta property="og:image" content="https://funfairugandalimited.co.ug/images/og-banner.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav">
+<a class="logo" href="index.html" aria-label="Fun Fair Uganda Limited, home"><span class="badge"><img src="images/logo.png" alt="Fun Fair Uganda Limited logo" width="44" height="44"></span><span>Fun Fair Uganda<small>Limited · Kampala</small></span></a>
+<nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="cars.html">Cars</a><a href="gallery.html">Gallery</a><a href="booking.html" aria-current="page">Booking</a></nav>
+<a class="btn gold" href="booking.html">Book a ride</a>
+<button class="menu" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+</div></header>
+<main id="main"><section class="phero"><div class="wrap"><h1>Book your ride</h1><p>Price any trip by route or by distance, add your details and send the booking on WhatsApp. It is confirmed once dispatch replies.</p></div></section>
+<section><div class="wrap"><div class="book"><div class="card"><h2 style="font-size:30px">1. Price your trip</h2>
+<div class="seg" role="group" aria-label="How to price the trip"><button type="button" class="on" data-m="route" aria-pressed="true">Popular route</button><button type="button" data-m="dist" aria-pressed="false">Custom distance</button></div>
+<div id="rbox" style="display:grid;gap:14px"><div><label for="from">Pickup</label><select id="from"></select></div><div><label for="to">Drop-off</label><select id="to"></select></div></div>
+<div id="dbox" hidden><label for="km">Distance driven in km (one way)</label><input id="km" type="number" min="1" max="1500" step="1" inputmode="numeric" placeholder="For example 120"><small style="color:var(--mute);font-size:12px">Use the distance from your map app. Above 300 km, call dispatch to confirm the price.</small></div>
+<div><label for="veh">Vehicle</label><select id="veh"></select></div>
+<div class="fgrid"><div class="full"><label for="trip">Trip type</label><select id="trip"><option value="oneway">One way</option><option value="return">Return trip, same day</option></select></div>
+<div><label for="wait">Waiting time (hours)</label><input id="wait" type="number" min="0" max="12" step="0.5" value="0" inputmode="decimal"></div><div><label for="nights">Overnight stays</label><input id="nights" type="number" min="0" max="14" step="1" value="0" inputmode="numeric"></div></div>
+<div class="price"><div><small id="meta">&nbsp;</small><strong id="amt">–</strong><small id="note"></small></div><div class="cur" role="group" aria-label="Currency"><button type="button" class="on" data-c="USD">USD</button><button type="button" data-c="UGX">UGX</button></div></div>
+<ul class="bd" id="bd" aria-label="Fare breakdown"></ul>
+<p class="basis"></p></div>
+<form class="card" id="bk" novalidate><h2 style="font-size:30px">2. Your details</h2><div class="fgrid">
+<div><label for="n">Full name *</label><input id="n" autocomplete="name" placeholder="John Doe"></div>
+<div><label for="p">Phone or WhatsApp *</label><input id="p" type="tel" inputmode="tel" autocomplete="tel" placeholder="+256 700 000000"></div>
+<div class="full"><label for="dt">Pickup date and time (Uganda time) *</label><input id="dt" type="datetime-local"><small style="color:var(--mute);font-size:12px">We need at least 3 hours’ notice. For sooner, call dispatch.</small></div>
+<div><label for="pax">Passengers</label><input id="pax" type="number" min="1" max="6" value="1" inputmode="numeric"></div><div><label for="bags">Luggage bags</label><input id="bags" type="number" min="0" max="6" value="2" inputmode="numeric"></div>
+<p class="warn full" id="cap" role="alert"></p>
+<div><label for="a">Pickup address or landmark</label><input id="a" placeholder="Hotel or landmark"></div><div><label for="d">Drop-off hotel or address</label><input id="d" placeholder="Hotel or address"></div>
+<div class="full"><label for="f">Flight number (airport pickups)</label><input id="f" placeholder="KQ 412" autocapitalize="characters"></div>
+<label class="chk full" for="cs"><input type="checkbox" id="cs"> I need a child seat. Dispatch confirms availability.</label>
+<div class="full"><label for="x">Extra stops or special requests</label><textarea id="x" rows="2" placeholder="For example, a stop at a pharmacy"></textarea></div>
+<label class="chk full" for="ok"><input type="checkbox" id="ok"> I agree my details are sent to Fun Fair Uganda through WhatsApp to arrange my ride.</label>
+<p class="err full" id="err" role="alert"></p>
+<button class="btn gold full" type="submit">Send booking on WhatsApp</button></div></form></div>
+<div class="head" style="margin:44px 0 18px"><div><h2 style="font-size:34px">Prefer to talk?</h2></div></div>
+<div class="btns"><a class="btn gold" href="tel:+256752485485">Call +256 752 485 485</a><a class="btn" href="https://wa.me/256752485485" rel="noopener">WhatsApp dispatch</a><a class="btn" href="mailto:funfairugandaltd78@yahoo.com">Email us</a></div></div></section></main>
+<footer><div class="wrap"><div class="fcols">
+<div><a class="logo" href="index.html"><span class="badge" style="width:64px;height:64px"><img src="images/logo.png" alt="" width="58" height="58" loading="lazy"></span><span>Fun Fair Uganda<small>Limited · Kampala</small></span></a><p style="max-width:300px;margin-top:14px">Registered passenger transport for airport transfers, town drives and chauffeur service across Uganda.</p></div>
+<div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="cars.html">Cars</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="booking.html">Booking</a></li></ul></div>
+<div><h4>We cover</h4><ul><li>Entebbe International Airport</li><li>Kampala and Mukono</li><li>Jinja and eastern Uganda</li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="tel:+256752485485">+256 752 485 485</a></li><li><a href="tel:+256772485485">+256 772 485 485</a></li><li><a href="tel:+256332276241">+256 332 276 241</a></li><li><a href="tel:+256702180231">+256 702 180 231</a></li><li><a href="mailto:funfairugandaltd78@yahoo.com">funfairugandaltd78@yahoo.com</a></li><li>Plot 12 Entebbe Road, Kampala</li></ul></div>
+</div><p class="copy">© 2026 Fun Fair Uganda Limited. Booking details are used only to arrange and confirm your transfer.</p></div></footer>
+<a class="wa" aria-label="Chat with dispatch on WhatsApp" href="https://wa.me/256752485485?text=Hello%20Fun%20Fair%20Uganda%2C%20I%20want%20to%20book%20a%20ride." rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/></svg></a>
+<div class="bar"><a href="tel:+256752485485">Call</a><a href="https://wa.me/256752485485?text=Hello%20Fun%20Fair%20Uganda%2C%20I%20want%20to%20book%20a%20ride." rel="noopener">WhatsApp</a><a class="g" href="booking.html">Book a ride</a></div>
+<script src="js/pricing.js"></script><script src="js/app.js"></script></body></html>
